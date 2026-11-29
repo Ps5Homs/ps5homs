@@ -680,6 +680,7 @@ textarea.rev-in{resize:vertical;min-height:58px}
 .rev-list .rh span:last-child{color:#F2B705;font-weight:400;white-space:nowrap}
 .rev-list .rt{margin:2px 0 0;word-break:break-word}
 .rev-list .rd{font-size:11px;color:var(--muted)}
+.rev-list-out{padding:0 12px 12px;max-height:none}
 .rev-empty{color:var(--muted);text-align:center;font-size:13px}
 #sdlg{width:min(92vw,520px)}
 .s-hint{margin:0 0 8px;font-size:13px;color:var(--muted)}
@@ -898,8 +899,8 @@ textarea.rev-in{resize:vertical;min-height:58px}
         <input class="sr" id="revHp" tabindex="-1" autocomplete="off" aria-hidden="true">
         <button class="btn btn-main rev-send" id="revSend" type="button">إرسال التقييم</button>
         <p class="rev-local" id="revLocal" hidden>ملاحظة: التعليقات تُحفظ حاليًا على هذا الجهاز فقط.</p>
-        <ul class="rev-list" id="revList"></ul>
       </div>
+      <ul class="rev-list rev-list-out" id="revList"></ul>
     </section>
     <div class="d-actions modal-actions-primary">
       <a class="btn btn-main" id="dWa" href="#" target="_blank" rel="noopener">اطلب عبر واتساب</a>
