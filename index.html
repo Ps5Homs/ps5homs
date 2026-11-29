@@ -1404,7 +1404,7 @@ applyImgs();</script>
 <script>
 (function(){
   /* رابط خدمة Google Apps Script (انظر ملف apps-script.gs). اتركه فارغًا لحفظ التعليقات على الجهاز فقط. */
-  var API = "https://script.google.com/macros/s/AKfycbx8O2Kp6eSsVU3UbljBQX3gnICtjMxpNXpNqwDGcgIaxdqfPwc5krFpyy6f1ddNXTFf/exec";
+  var API = "https://script.google.com/macros/s/AKfycbzJdQb53P4X42Jt6c3jYjUDctgc7MtO--NhaiXKeeFrbJ9bk1LAAxHkHobMhc9eIWPLyw/exec";
   var LK = "ps5homs_reviews", cur = null, pick = 0, $q = function(i){ return document.getElementById(i); };
   var BAD = /(https?:|www\.|\.com|\.net|t\.me|wa\.me)/i;
   function loadLocal(){ try { return JSON.parse(localStorage.getItem(LK) || "{}"); } catch (e) { return {}; } }
@@ -1507,7 +1507,7 @@ applyImgs();</script>
     if (API) {
       post({action: "suggest", name: name, platform: plat, note: note}).then(function(){
         sd.close(); $q("sName").value = ""; $q("sNote").value = ""; toast("\u2713 وصلنا اقتراحك، شكرًا لك");
-      }).catch(function(){ toast("تعذّر الإرسال، حاول مرة ثانية"); }).then(function(){ btn.disabled = false; });
+      }).catch(function(err){ toast("تعذّر الإرسال: " + (err && err.message ? err.message : "")); }).then(function(){ btn.disabled = false; });
     } else {
       window.open(waLink(msg), "_blank", "noopener"); sd.close(); btn.disabled = false;
     }
